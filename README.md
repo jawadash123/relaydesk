@@ -1,20 +1,24 @@
-# RelayDesk — GitHub Pages deploy
+# RelayDesk
 
-Permanent link ke liye tayyar package. Ye wahi premium redesign wali RelayDesk file hai jo aaj client ko dikhane ke liye use hui thi.
+RelayDesk is a customer support desk web application with a staff inbox, ticket detail with AI triage recommendations, customer portal, dashboard, knowledge base and admin tools.
 
-## Kya hai
+## Live Demo
 
-- `index.html` — poori RelayDesk app ek hi file mein (1.4 MB). Koi server, database ya API key nahi chahiye. Sirf Google Fonts internet se load hote hain. Demo data hi hai, is liye public repo mein rakhna safe hai.
-- Deploy hone ke baad permanent link ye hoga: **https://jawadash123.github.io/relaydesk/**
+https://jawadash123.github.io/relaydesk/
 
-## Deploy ka tareeqa (Jawad ki haan ke baad)
+## About
 
-1. GitHub par public repo `relaydesk` banao (jawadash123 account, naam free hai, check ho chuka hai).
-2. `index.html` aur ye README push karo.
-3. Repo Settings > Pages mein jaa kar Source: `main` branch, `/ (root)` select karo aur Save karo.
-4. 1-2 minute mein link live ho jayega aur phir hamesha chalega, laptop band ho to bhi.
+- The full application runs from a single `index.html` file. No server, database or API key is required.
+- All data shown is synthetic demo data. The AI behaviour is simulated for demonstration purposes.
+- Staff retain authority over routing, replies and resolution. AI recommendations are advisory only.
 
-## Note
+## Run Locally
 
-- Trycloudflare wala temporary link is se alag hai, wo window band hote hi khatam ho jata hai. Ye link permanent hai.
-- Muse wala public link bhi permanent hai, ye us ka apne GitHub account par wala version hai.
+Open `index.html` in any modern browser, or serve the folder with any static file server.
+
+## Author
+
+Muhammad Jawad Ali
+- Portfolio: https://jawad-portfolio-opal.vercel.app/
+- GitHub: https://github.com/jawadash123
+- LinkedIn: https://www.linkedin.com/in/muhammad-jawad-ali-28b40928b/
